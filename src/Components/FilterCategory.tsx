@@ -73,7 +73,7 @@ const FilterCategory = ({ totalItems }: FilterCategoryProps) => {
                     type="button"
                     onClick={() => updateFilter("All")}
                     className={`rounded-full px-4 py-1.5 text-sm font-semibold transition-all ${selectedCategory === "All"
-                        ? "bg-orange-100 text-red-600"
+                        ? "bg-red-100 text-red-600"
                         : "bg-gray-100 text-gray-800 hover:bg-orange-50 hover:text-orange-600"
                         }`}
                 >
@@ -87,7 +87,7 @@ const FilterCategory = ({ totalItems }: FilterCategoryProps) => {
                         type="button"
                         onClick={() => updateFilter(category)}
                         className={`rounded-full px-4 py-1.5 text-sm font-semibold transition-all ${selectedCategory === category
-                            ? "bg-orange-100 text-orange-600"
+                            ? "bg-red-100 text-red-600"
                             : "bg-gray-100 text-gray-800 hover:bg-orange-50 hover:text-orange-600"
                             }`}
                     >
