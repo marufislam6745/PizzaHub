@@ -14,7 +14,7 @@ import {
     DropdownMenuSeparator,
     DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { Avatar, AvatarBadge, AvatarFallback } from "@/components/ui/avatar"
+import { Avatar, AvatarBadge, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Button } from "@/components/ui/button"
 import { authClient } from "@/lib/auth-client";
 import { MdLogout } from "react-icons/md";
@@ -73,6 +73,11 @@ export default function Navbar() {
                                     <DropdownMenuTrigger render={
                                         <Button variant="ghost" className="rounded-full p-1">
                                             <Avatar>
+                                                <AvatarImage
+                                                    src={session?.user.image || ''}
+                                                    alt="profileimage"
+                                                    className="grayscale"
+                                                />
                                                 <AvatarFallback>
                                                     {session?.user?.name?.charAt(0)?.toUpperCase() || "U"}
                                                 </AvatarFallback>
@@ -175,6 +180,11 @@ export default function Navbar() {
                                         <DropdownMenuTrigger render={
                                             <Button variant="ghost" className="rounded-full p-1">
                                                 <Avatar>
+                                                    <AvatarImage
+                                                        src={session?.user.image || ''}
+                                                        alt="profileimage"
+                                                        className="grayscale"
+                                                    />
                                                     <AvatarFallback>
                                                         {session?.user?.name?.charAt(0)?.toUpperCase() || "U"}
                                                     </AvatarFallback>

@@ -10,11 +10,11 @@ const PizzaSection = async () => {
     const data:IPizza[] = await res.json()
 
     return (
-        <div className="max-w-7xl mx-auto py-16 px-4 md:px-8 lg:px-12">
+        <div className="max-w-7xl mx-auto py-14 px-4 md:px-8 lg:px-12">
             {/* Header */}
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
                 <div>
-                    <span className="text-orange-500 font-semibold text-sm uppercase tracking-widest">
+                    <span className="text-red-600 font-semibold text-sm uppercase tracking-widest">
                         Explore Nearby
                     </span>
                     <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-2">
@@ -28,7 +28,7 @@ const PizzaSection = async () => {
 
                 <Link
                     href="/restaurants"
-                    className="text-orange-500 font-semibold flex items-center gap-2 hover:gap-3 transition-all"
+                    className="text-red-500 font-semibold flex items-center gap-2 hover:gap-3 transition-all"
                 >
                     See all items <ArrowUpRight size={18} />
                 </Link>

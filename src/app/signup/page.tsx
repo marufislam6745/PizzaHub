@@ -67,8 +67,7 @@ export default function SignupPage() {
         const formData = new FormData();
         formData.append("image", image);
 
-        const response = await fetch(
-            `https://api.imgbb.com/1/upload?key=${apiKey}`,
+        const response = await fetch(`https://api.imgbb.com/1/upload?key=${apiKey}`,
             {
                 method: "POST",
                 body: formData,
@@ -91,7 +90,7 @@ export default function SignupPage() {
 
         e.preventDefault();
         const formData = new FormData(e.currentTarget)
-        const userdata = Object.fromEntries(formData.entries()) as { name: string, email: string, password: string, role: string }
+        const userdata = Object.fromEntries(formData.entries()) as { name: string, email: string, password: string, role: string, image: string }
         //console.log(userdata)
         let imageUrl = "";
 
