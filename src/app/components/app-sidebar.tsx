@@ -52,7 +52,7 @@ const menuItemByRole: Record<UserRole, MenuItem[]> = {
         },
         {
             name: "Profile Setting",
-            url: "/dashboard/#",
+            url: "/profile",
             icon: Settings,
         },
     ],
@@ -87,7 +87,7 @@ const menuItemByRole: Record<UserRole, MenuItem[]> = {
         },
         {
             name: "Profile Settings",
-            url: "/dashboard/#",
+            url: "/profile",
             icon: Settings,
         },
     ],
