@@ -3,7 +3,7 @@ import HowItWorks from "@/components/ChooseAnyOne";
 import ExtraSection from "@/components/ExtraSection";
 import Footer from "@/components/Footer";
 import PizzaSection from "@/components/PizzaSection";
-import Subscribe from "@/components/Subscribe";
+import Newsletter from "@/components/Subscribe";
 
 
 export default function Home() {
@@ -13,7 +13,7 @@ export default function Home() {
       <PizzaSection></PizzaSection>
       <ExtraSection></ExtraSection>
       <HowItWorks></HowItWorks>
-      <Subscribe></Subscribe>
+      <Newsletter></Newsletter>
       <Footer></Footer>
     </div>
   );
