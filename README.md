@@ -68,12 +68,12 @@ PizzaHub is a modern pizza ordering and delivery platform where customers can di
 
 ## 🌐 Live Website
 
-**Live Demo:** YOUR_LIVE_WEBSITE_URL
+**Live Demo:** https://pizza-hub-chi.vercel.app
 
 ## 🔗 Repository Links
 
-- **Client Repository:** YOUR_CLIENT_REPOSITORY_URL
-- **Server Repository:** YOUR_SERVER_REPOSITORY_URL
+- **Client Repository:** https://github.com/marufislam6745/PizzaHub
+- **Server Repository:** https://github.com/marufislam6745/pizzahub-server
 
 ---
 
