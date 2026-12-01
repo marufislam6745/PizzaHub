@@ -109,9 +109,11 @@ export default function Navbar() {
                                                 </DropdownMenuLabel>
                                             </Link>
 
-                                            <DropdownMenuLabel className="font-bold text-base">
-                                                Profile Setting
-                                            </DropdownMenuLabel>
+                                            <Link href={'/profile'}>
+                                                <DropdownMenuLabel className="font-bold text-base">
+                                                    Profile Setting
+                                                </DropdownMenuLabel>
+                                            </Link>
 
                                         </DropdownMenuGroup>
 
@@ -216,9 +218,11 @@ export default function Navbar() {
                                                     </DropdownMenuLabel>
                                                 </Link>
 
-                                                <DropdownMenuLabel className="font-bold text-base">
-                                                    Profile Setting
-                                                </DropdownMenuLabel>
+                                                <Link href={'/profile'}>
+                                                    <DropdownMenuLabel className="font-bold text-base">
+                                                        Profile Setting
+                                                    </DropdownMenuLabel>
+                                                </Link>
 
                                             </DropdownMenuGroup>
 
