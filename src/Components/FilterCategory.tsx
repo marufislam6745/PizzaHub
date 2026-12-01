@@ -49,7 +49,7 @@ const FilterCategory = ({ totalItems }: FilterCategoryProps) => {
     };
 
     return (
-        <div className="mb-7 w-full space-y-5">
+        <div className=" mb-7 w-full space-y-5">
 
             {/* Header */}
             <div className="flex items-center justify-between">

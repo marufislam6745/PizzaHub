@@ -1,4 +1,5 @@
 
+import Footer from '@/components/Footer';
 import SortbyData from '@/components/SortbyData';
 import { getActivePizza } from '@/lib/action/item';
 import { IPizza } from '@/type';
@@ -54,6 +55,7 @@ const RestaurantMenuPage = async ({ searchParams }: { searchParams: Promise<{ [k
                 </div>
             </div>
             <SortbyData item={item}></SortbyData>
+            <Footer></Footer>
         </div>
     );
 };

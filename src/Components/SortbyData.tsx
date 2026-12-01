@@ -33,10 +33,11 @@ const SortbyData = ({ item }: { item: IPizza[] }) => {
 
     return (
         <section className="w-full px-3 py-5 sm:px-6 lg:px-10">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-7xl mx-auto mb-4">
                 {/* Sort Section */}
                 <div className="mb-6 flex justify-end">
                     <FilterCategory totalItems={item.length}></FilterCategory>
+
                     <div className="flex items-center gap-2">
                         <label
                             htmlFor="sort"
