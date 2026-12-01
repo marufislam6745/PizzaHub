@@ -26,6 +26,13 @@ export default function LoginPage() {
         }
     }
 
+    const handleGooglebtn = async () => {
+        await authClient.signIn.social({
+            provider: "google"
+        })
+    }
+
+
     return (
         <div className="min-h-screen flex items-center justify-center px-4 py-10 bg-red-50">
 
@@ -97,6 +104,7 @@ export default function LoginPage() {
                 {/* Google Login */}
                 <button
                     type="button"
+                    onClick={handleGooglebtn}
                     className="w-full flex items-center justify-center gap-3 border border-gray-300 hover:bg-gray-50 py-3 rounded-xl font-medium text-gray-700 transition"
                 >
                     <FcGoogle size={24} />

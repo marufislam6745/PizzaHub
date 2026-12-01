@@ -111,7 +111,6 @@ export default function SignupPage() {
             toast.error(error.message || 'Something error!')
         }
 
-
         // Password validation
         if (password.length < 6) {
             setError("Password must be at least 6 characters long.");
@@ -132,6 +131,12 @@ export default function SignupPage() {
         setError("");
 
     };
+
+    const handleGooglebtn = async () => {
+        await authClient.signIn.social({
+            provider: "google"
+        })
+    }
 
     return (
         <div className="min-h-screen bg-red-50 flex items-center justify-center px-4 py-10">
@@ -336,6 +341,7 @@ export default function SignupPage() {
                 {/* Google */}
                 <button
                     type="button"
+                    onClick={handleGooglebtn}
                     className="flex items-center justify-center gap-3 w-full border border-gray-300 hover:bg-gray-50 py-3 rounded-xl font-medium text-gray-700 transition"
                 >
                     <FcGoogle size={24} />    Continue with Google
