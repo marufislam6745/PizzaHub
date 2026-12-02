@@ -13,11 +13,12 @@ import {
     DropdownMenuLabel,
     DropdownMenuSeparator,
     DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
-import { Avatar, AvatarBadge, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
-import { Button } from "@/components/ui/button"
-import { authClient } from "@/lib/auth-client";
+} from "./ui/dropdown-menu"
+import { Avatar, AvatarBadge, AvatarFallback, AvatarImage } from "./ui/avatar"
+import { Button } from "./ui/button"
+
 import { MdLogout } from "react-icons/md";
+import { authClient } from "@/lib/auth-client";
 
 
 export default function Navbar() {
