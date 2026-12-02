@@ -6,11 +6,11 @@ import { useRender } from "@base-ui/react/use-render"
 import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "cn"
 
-import { useIsMobile } from "@/hooks/use-mobile"
+import { useIsMobile } from "@/hooks/use-mobile";
 
-import { Separator } from "../ui/separator"
+import { Separator } from "../ui/separator";
 
-import { Skeleton } from "../ui/skeleton"
+import { Skeleton } from "../ui/skeleton";
 import {
   Tooltip,
   TooltipContent,
