@@ -1,9 +1,9 @@
-import Banner from "@/components/Banner";
-import HowItWorks from "@/components/ChooseAnyOne";
-import ExtraSection from "@/components/ExtraSection";
-import Footer from "@/components/Footer";
-import PizzaSection from "@/components/PizzaSection";
-import Newsletter from "@/components/Subscribe";
+import Banner from "../components/Banner";
+import HowItWorks from "../components/ChooseAnyOne";
+import ExtraSection from "../components/ExtraSection";
+import Footer from "../components/Footer";
+import PizzaSection from "../components/PizzaSection";
+import Newsletter from "../components/Subscribe";
 
 
 export default function Home() {

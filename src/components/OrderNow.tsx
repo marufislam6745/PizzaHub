@@ -8,7 +8,7 @@ import React, { useState } from 'react';
 import toast from 'react-hot-toast';
 
 
-export interface IOrderPreview {
+interface IOrderPreview {
     itemId: string,
     title: string;
     price: number;

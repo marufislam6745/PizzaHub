@@ -1,14 +1,6 @@
 
 'use client'
-import {
-    Sidebar,
-    SidebarContent,
-    SidebarGroup,
-    SidebarHeader,
-    SidebarMenu,
-    SidebarMenuButton,
-    SidebarMenuItem,
-} from "@/components/ui/sidebar"
+
 
 import { authClient } from "@/lib/auth-client"
 
@@ -24,6 +16,7 @@ import {
     UserCog,
 } from "lucide-react"
 import Link from "next/link"
+import { Sidebar, SidebarContent, SidebarGroup, SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem } from "./ui/sidebar"
 
 // Define roles
 type UserRole = "customer" | "vendor" | "admin"

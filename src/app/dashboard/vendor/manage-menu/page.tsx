@@ -4,8 +4,9 @@ import { headers } from 'next/headers';
 import Image from 'next/image';
 import React from 'react';
 import { Pizza, UtensilsCrossed, LocateIcon } from "lucide-react";
-import DeleteMenu from '@/components/DeleteMenu';
+
 import { authFetch } from '@/lib/core/server';
+import DeleteMenu from '@/components/DeleteMenu';
 
 
 const ManageMenuPage = async () => {

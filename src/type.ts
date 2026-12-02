@@ -31,3 +31,19 @@ export interface IOrder {
     useremail: string,
     category: string
 }
+
+export interface IOrderPreview {
+    itemId: string,
+    title: string;
+    price: number;
+    image:string,
+    deliveryDate: string;
+    address: string;
+    orderedAt: string;
+    status: string,
+    vendorId: string,
+    vendoremail: string,
+    userId: string,
+    useremail: string,
+    category:string
+}
