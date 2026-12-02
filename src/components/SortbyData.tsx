@@ -7,7 +7,6 @@ import { ArrowUpRight, MapPin, Star } from "lucide-react";
 import Link from "next/link";
 import { IPizza } from "@/type";
 import FilterCategory from "./FilterCategory";
-;
 
 const SortbyData = ({ item }: { item: IPizza[] }) => {
     const [sort, setSort] = useState("");

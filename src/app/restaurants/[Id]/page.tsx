@@ -1,7 +1,7 @@
 import React from 'react';
 import { MapPin, Star } from "lucide-react";
 import Image from 'next/image';
-import OrderNow from '@/components/OrderNow';
+import OrderNow from '../../../components/OrderNow';
 import { authFetch } from '@/lib/core/server';
 
 interface Props {

@@ -6,7 +6,7 @@ import React from 'react';
 import { Pizza, UtensilsCrossed, LocateIcon } from "lucide-react";
 
 import { authFetch } from '@/lib/core/server';
-import DeleteMenu from '@/components/DeleteMenu';
+import DeleteMenu from '../../../../components/DeleteMenu';
 
 
 const ManageMenuPage = async () => {

@@ -2,7 +2,7 @@
 import { customerOrder } from '@/lib/action/item';
 import { auth } from '@/lib/auth';
 import { headers } from 'next/headers';
-import CustomerOrderClient from '@/components/CustomerOrderClient';
+import CustomerOrderClient from '../../../../components/CustomerOrderClient';
 
 const CustomerOrderpage = async () => {
     const session = await auth.api.getSession({

@@ -1,5 +1,5 @@
 
-import AdminmanageMenu from '@/components/AdminmanageMenu';
+import AdminmanageMenu from '../../../../components/AdminmanageMenu';
 import React from 'react';
 
 const ManageMenuItempage = async () => {

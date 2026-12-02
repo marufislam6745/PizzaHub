@@ -1,6 +1,6 @@
 
-import Footer from '@/components/Footer';
-import SortbyData from '@/components/SortbyData';
+import Footer from '../../components/Footer';
+import SortbyData from '../../components/SortbyData';
 import { getActivePizza } from '@/lib/action/item';
 import { IPizza } from '@/type';
 import Image from 'next/image';
